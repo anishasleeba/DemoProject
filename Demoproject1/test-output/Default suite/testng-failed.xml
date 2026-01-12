@@ -3,12 +3,13 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="testscripts.LoginTest">
+      <class name="testscripts.ManageNewstest">
         <methods>
-          <include name="verifyTheUserIsAbleToLoginUsingValidCredentials"/>
           <include name="initialiseBrowser"/>
+          <include name="close"/>
+          <include name="AlertPresent"/>
         </methods>
-      </class> <!-- testscripts.LoginTest -->
+      </class> <!-- testscripts.ManageNewstest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

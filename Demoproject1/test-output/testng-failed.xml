@@ -2,14 +2,15 @@
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
 <suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Test(failed)">
+    <parameter name="browser" value="chrome"/>
     <classes>
-      <class name="testscripts.LoginTest">
+      <class name="testscripts.ManageNewstest">
         <methods>
-          <include name="verifyTheUserIsAbleToLoginUsingValidCredentials"/>
           <include name="initialiseBrowser"/>
           <include name="close"/>
+          <include name="AlertPresent"/>
         </methods>
-      </class> <!-- testscripts.LoginTest -->
+      </class> <!-- testscripts.ManageNewstest -->
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [Suite] -->
