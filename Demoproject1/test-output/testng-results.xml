@@ -2,12 +2,12 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-01-12T00:52:07 IST" name="Suite" finished-at="2026-01-12T00:52:13 IST" duration-ms="5494">
+  <suite started-at="2026-01-13T17:24:51 IST" name="Suite" finished-at="2026-01-13T17:24:56 IST" duration-ms="5067">
     <groups>
     </groups>
-    <test started-at="2026-01-12T00:52:07 IST" name="Test" finished-at="2026-01-12T00:52:13 IST" duration-ms="5494">
+    <test started-at="2026-01-13T17:24:51 IST" name="Test" finished-at="2026-01-13T17:24:56 IST" duration-ms="5067">
       <class name="testscripts.ManageNewstest">
-        <test-method is-config="true" signature="initialiseBrowser(java.lang.String)[pri:0, instance:testscripts.ManageNewstest@7dcf94f8]" started-at="2026-01-12T00:52:07 IST" name="initialiseBrowser" finished-at="2026-01-12T00:52:11 IST" duration-ms="3635" status="PASS">
+        <test-method is-config="true" signature="initialiseBrowser(java.lang.String)[pri:0, instance:testscripts.ManageNewstest@7dcf94f8]" started-at="2026-01-13T17:24:51 IST" name="initialiseBrowser" finished-at="2026-01-13T17:24:54 IST" duration-ms="3074" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -18,11 +18,11 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- initialiseBrowser -->
-        <test-method signature="AlertPresent()[pri:0, instance:testscripts.ManageNewstest@7dcf94f8]" started-at="2026-01-12T00:52:11 IST" name="AlertPresent" finished-at="2026-01-12T00:52:13 IST" duration-ms="1830" status="PASS">
+        <test-method signature="AlertPresent()[pri:0, instance:testscripts.ManageNewstest@7dcf94f8]" started-at="2026-01-13T17:24:54 IST" name="AlertPresent" finished-at="2026-01-13T17:24:56 IST" duration-ms="1956" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- AlertPresent -->
-        <test-method is-config="true" signature="close()[pri:0, instance:testscripts.ManageNewstest@7dcf94f8]" started-at="2026-01-12T00:52:13 IST" name="close" finished-at="2026-01-12T00:52:13 IST" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="close()[pri:0, instance:testscripts.ManageNewstest@7dcf94f8]" started-at="2026-01-13T17:24:56 IST" name="close" finished-at="2026-01-13T17:24:56 IST" duration-ms="0" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- close -->
