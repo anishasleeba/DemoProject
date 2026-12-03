@@ -16,12 +16,12 @@ public class ManageNewstest extends Base{
 		
 		String name = ExcelUtility.getStringData(1, 0, "LoginPage");
 		String pass = ExcelUtility.getStringData(1, 1, "LoginPage");
-		LoginPage loginpage = new LoginPage(driver);
+		LoginPage loginpage = new LoginPage(getDriver());
 		loginpage.enterUsername(name);
 		loginpage.enterPassword(pass);
 		loginpage.signinButtonClick();
 		
-		ManageNewspage managenewspage = new ManageNewspage(driver);
+		ManageNewspage managenewspage = new ManageNewspage(getDriver());
 		managenewspage.clickManageNews();
 		managenewspage.clickNewNews();
 		managenewspage.enterMessage();

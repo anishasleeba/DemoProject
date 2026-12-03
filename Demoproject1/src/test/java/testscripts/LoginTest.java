@@ -18,7 +18,8 @@ public class LoginTest extends Base {
 		String name = ExcelUtility.getStringData(1, 0, "LoginPage");
 		String pass = ExcelUtility.getStringData(1, 1, "LoginPage");
 		System.out.println(name + pass);
-		LoginPage loginpage = new LoginPage(driver);
+		//LoginPage loginpage = new LoginPage(driver);
+		LoginPage loginpage = new LoginPage(getDriver());
 		loginpage.enterUsername(name);
 		loginpage.enterPassword(pass);
 		loginpage.signinButtonClick();
@@ -34,7 +35,8 @@ public class LoginTest extends Base {
 		// String pass = "dfgfdghd";
 		String name = ExcelUtility.getStringData(2, 0, "LoginPage");
 		String pass = ExcelUtility.getStringData(2, 1, "LoginPage");
-		LoginPage loginpage = new LoginPage(driver);
+		//LoginPage loginpage = new LoginPage(driver);
+				LoginPage loginpage = new LoginPage(getDriver());
 
 		loginpage.enterUsername(name);
 		loginpage.enterPassword(pass);
@@ -51,7 +53,8 @@ public class LoginTest extends Base {
 		// String pass = "dfgfdghd";
 		String name = ExcelUtility.getStringData(3, 0, "LoginPage");
 		String pass = ExcelUtility.getStringData(3, 1, "LoginPage");
-		LoginPage loginpage = new LoginPage(driver);
+		//LoginPage loginpage = new LoginPage(driver);
+				LoginPage loginpage = new LoginPage(getDriver());
 		loginpage.enterUsername(name);
 		loginpage.enterPassword(pass);
 		loginpage.signinButtonClick();
@@ -64,7 +67,8 @@ public class LoginTest extends Base {
 		// String pass = "dfgfdghd";
 		String name = ExcelUtility.getStringData(4, 0, "LoginPage");
 		String pass = ExcelUtility.getStringData(4, 1, "LoginPage");
-		LoginPage loginpage = new LoginPage(driver);
+		//LoginPage loginpage = new LoginPage(driver);
+				LoginPage loginpage = new LoginPage(getDriver());
 		loginpage.enterUsername(name);
 		loginpage.enterPassword(pass);
 		loginpage.signinButtonClick();

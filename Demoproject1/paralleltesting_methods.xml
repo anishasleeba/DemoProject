@@ -6,10 +6,7 @@
 		<classes>
 
 			<class name="testscripts.LoginTest">
-				<methods>
-					<include name="verifyTheUserIsAbleToLoginUsingValidCredentials"></include>
-					<include name="verifyTheUserIsAbleToLoginUsingInvalidPassword"></include>
-				</methods>
+				
 			</class>
 		</classes>
 	</test> 

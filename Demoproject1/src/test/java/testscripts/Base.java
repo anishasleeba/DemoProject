@@ -24,9 +24,14 @@ import utilities.WaitUtility;
 
 public class Base {
 
-	public WebDriver driver;
+	//public WebDriver driver;
 	FileInputStream fileinputstream;
 	Properties properties;
+	 private static ThreadLocal<WebDriver> driver = new ThreadLocal<>();
+
+	    public WebDriver getDriver() {
+	        return driver.get();
+	    }
 	
 	@BeforeMethod(alwaysRun = true)
 	@Parameters("browser")
@@ -41,26 +46,32 @@ public class Base {
 		}
 		if(browser.equalsIgnoreCase("chrome")) {
 			
-			driver = new ChromeDriver();
+			//driver = new ChromeDriver();
+			 driver.set(new ChromeDriver());
 		}
 		else if (browser.equalsIgnoreCase("firefox")) {
 			
-			driver = new FirefoxDriver();
+			//driver = new FirefoxDriver();
+			driver.set(new FirefoxDriver());
 			
 
 		}
 		else {
 			throw new Exception ("Invalid browser");
 		}
-		//driver.get("https://groceryapp.uniqassosiates.com/admin");
-		driver.get(properties.getProperty("url"));
-		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(WaitUtility.IMPLICITWAIT))	;
-		driver.manage().window().maximize();
+		
+//		driver.get(properties.getProperty("url"));
+//		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(WaitUtility.IMPLICITWAIT))	;
+//		driver.manage().window().maximize();
+		getDriver().get(properties.getProperty("url"));
+		getDriver().manage().window().maximize();
 	}
 	@AfterMethod(alwaysRun = true)
 	public void close() {
 		// driver.close(); -> close current tab
 		//driver.quit(); // --> close all tabs
+		 getDriver().quit();
+	        driver.remove();
 	}
 
 	

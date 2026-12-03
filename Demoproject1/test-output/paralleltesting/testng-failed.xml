@@ -6,8 +6,9 @@
     <classes>
       <class name="testscripts.LoginTest">
         <methods>
-          <include name="verifyTheUserIsAbleToLoginUsingValidCredentials"/>
           <include name="initialiseBrowser"/>
+          <include name="verifyTheUserIsAbleToLoginUsingInvalidUsername"/>
+          <include name="close"/>
         </methods>
       </class> <!-- testscripts.LoginTest -->
     </classes>
